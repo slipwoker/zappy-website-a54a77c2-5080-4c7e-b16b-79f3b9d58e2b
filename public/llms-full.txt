@@ -2,13 +2,13 @@
 
 An online store specializing in the sale of hats. The business focuses on e-commerce with a product-driven shopping experience, offering customers the ability to browse and purchase hats online.
 
-Source: https://mizhat-a54a77c2.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את הפלטפורמה המושלמת למכירת כובעים — MIZHAT
 
-URL: https://mizhat-a54a77c2.zappy5.app
+URL: https://example.com
 Description: חנות הכובעים המקוונת המובילה מציעה חוויית קנייה ייחודית עם מיטב הפלטפורמות לעסקים קטנים. דפדף, בחר והתאהב בסגנון שמתאים לך — התחל לקנות עכשיו!
 
 גלה את הפלטפורמה המושלמת למכירת כובעים — MIZHAT
@@ -450,7 +450,7 @@ Description: חנות הכובעים המקוונת המובילה מציעה ח
 
 ## המסע שעיצב כל כובע מחדש — MIZHAT
 
-URL: https://mizhat-a54a77c2.zappy5.app/brand-story
+URL: https://example.com/brand-story
 Description: צלול אל הסיפור שמאחורי MIZHAT, המותג שמחבר בין תשוקה לעיצוב כובעים לבין פלטפורמות B2B מתקדמות. גלה איך הפכנו חזון לחוויית קנייה בלתי נשכחת — קרא עוד.
 
 המסע שעיצב כל כובע מחדש — MIZHAT
@@ -904,7 +904,7 @@ MIZHAT נולדה מתוך אהבה לקצב החיים המודרני — הת�
 
 ## השראה שתשנה את כל הלוק — MIZHAT
 
-URL: https://mizhat-a54a77c2.zappy5.app/lookbook
+URL: https://example.com/lookbook
 Description: לוקבוק הכובעים שלנו חושף קולקציות מרהיבות שמתאימות לכל סגנון ואירוע. גלה איך למכור עסק איקומרס עם טרנדים שובי לב — הצץ עכשיו וקבל השראה.
 
 השראה שתשנה את כל הלוק — MIZHAT
@@ -1309,7 +1309,7 @@ Description: לוקבוק הכובעים שלנו חושף קולקציות מר
 
 ## כל התשובות שתצטרך לפני הקנייה — MIZHAT
 
-URL: https://mizhat-a54a77c2.zappy5.app/faq
+URL: https://example.com/faq
 Description: שאלות נפוצות על רכישת כובעים אונליין, מדיניות משלוחים והפלטפורמה הטובה ביותר למסחר אלקטרוני. קבל את כל המידע כדי לקנות בביטחון — בדוק עכשיו.
 
 כל התשובות שתצטרך לפני הקנייה — MIZHAT
@@ -1763,7 +1763,7 @@ Description: שאלות נפוצות על רכישת כובעים אונליין
 
 ## דבר איתנו ונתפור לך מענה — MIZHAT
 
-URL: https://mizhat-a54a77c2.zappy5.app/contact
+URL: https://example.com/contact
 Description: צור קשר עם צוות MIZHAT לכל שאלה על כובעים, שיתופי פעולה או פלטפורמות B2B למסחר אלקטרוני. אנחנו כאן כדי להפוך את החוויה שלך למושלמת — שלח הודעה עכשיו.
 
 דבר איתנו ונתפור לך מענה — MIZHAT
@@ -2134,7 +2134,7 @@ MIZHAT היא חנות אונליין דיגיטלית, וכל השירות של
 
 ## מוצרים
 
-URL: https://mizhat-a54a77c2.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - MIZHAT
 
 מוצרים - MIZHAT
@@ -2395,7 +2395,7 @@ Description: המוצרים שלנו - MIZHAT
 
 ## עגלת קניות
 
-URL: https://mizhat-a54a77c2.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - MIZHAT
@@ -2632,7 +2632,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://mizhat-a54a77c2.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - MIZHAT
@@ -3055,7 +3055,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://mizhat-a54a77c2.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - MIZHAT
@@ -3299,7 +3299,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://mizhat-a54a77c2.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - MIZHAT
@@ -3698,7 +3698,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://mizhat-a54a77c2.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - MIZHAT
@@ -3959,7 +3959,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://mizhat-a54a77c2.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - MIZHAT
@@ -4249,7 +4249,7 @@ MIZHAT מחויבת לשביעות רצון לקוחותיה. מדיניות ז�
 
 ## פרטי המוצר
 
-URL: https://mizhat-a54a77c2.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - MIZHAT
 
 פרטי המוצר - MIZHAT
@@ -4488,7 +4488,7 @@ Description: פרטי המוצר - MIZHAT
 
 ## מוצרים
 
-URL: https://mizhat-a54a77c2.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - MIZHAT
 
 מוצרים - MIZHAT
@@ -4751,7 +4751,7 @@ Description: מוצרים - MIZHAT
 
 ## מדיניות פרטיות
 
-URL: https://mizhat-a54a77c2.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5032,7 +5032,7 @@ MIZHAT ("החברה", "אנו", "שלנו") מחויבת להגן על פרטי�
 
 ## הצהרת נגישות
 
-URL: https://mizhat-a54a77c2.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5322,7 +5322,7 @@ MIZHAT מחויבת להנגיש את השירותים לכלל הציבור. א
 
 ## תנאי שימוש
 
-URL: https://mizhat-a54a77c2.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5631,7 +5631,7 @@ MIZHAT מספקת E-commerce דרך האתר. השירותים כפופים לת
 
 ## תודה על פנייתך
 
-URL: https://mizhat-a54a77c2.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: MIZHAT - תודה על פנייתך
 
 תודה על פנייתך

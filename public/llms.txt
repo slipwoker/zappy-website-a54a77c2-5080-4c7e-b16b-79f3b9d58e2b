@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://mizhat-a54a77c2.zappy5.app
+https://example.com
 חנות הכובעים המקוונת המובילה מציעה חוויית קנייה ייחודית עם מיטב הפלטפורמות לעסקים קטנים. דפדף, בחר והתאהב בסגנון שמתאים לך — התחל לקנות עכשיו!
 
 ### הסיפור שלנו
-https://mizhat-a54a77c2.zappy5.app/brand-story
+https://example.com/brand-story
 צלול אל הסיפור שמאחורי MIZHAT, המותג שמחבר בין תשוקה לעיצוב כובעים לבין פלטפורמות B2B מתקדמות. גלה איך הפכנו חזון לחוויית קנייה בלתי נשכחת — קרא עוד.
 
 ### לוקבוק
-https://mizhat-a54a77c2.zappy5.app/lookbook
+https://example.com/lookbook
 לוקבוק הכובעים שלנו חושף קולקציות מרהיבות שמתאימות לכל סגנון ואירוע. גלה איך למכור עסק איקומרס עם טרנדים שובי לב — הצץ עכשיו וקבל השראה.
 
 ### שאלות נפוצות
-https://mizhat-a54a77c2.zappy5.app/faq
+https://example.com/faq
 שאלות נפוצות על רכישת כובעים אונליין, מדיניות משלוחים והפלטפורמה הטובה ביותר למסחר אלקטרוני. קבל את כל המידע כדי לקנות בביטחון — בדוק עכשיו.
 
 ### צור קשר
-https://mizhat-a54a77c2.zappy5.app/contact
+https://example.com/contact
 צור קשר עם צוות MIZHAT לכל שאלה על כובעים, שיתופי פעולה או פלטפורמות B2B למסחר אלקטרוני. אנחנו כאן כדי להפוך את החוויה שלך למושלמת — שלח הודעה עכשיו.
 
 ### Products
-https://mizhat-a54a77c2.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - MIZHAT
 
 ### Cart
-https://mizhat-a54a77c2.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://mizhat-a54a77c2.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://mizhat-a54a77c2.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://mizhat-a54a77c2.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://mizhat-a54a77c2.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://mizhat-a54a77c2.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - MIZHAT
 
 ### Category
-https://mizhat-a54a77c2.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - MIZHAT
 
 ### תודה על פנייתך
-https://mizhat-a54a77c2.zappy5.app/thank-you
+https://example.com/thank-you
 MIZHAT - תודה על פנייתך
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://mizhat-a54a77c2.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://mizhat-a54a77c2.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://mizhat-a54a77c2.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -104,8 +104,8 @@ E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://mizhat-a54a77c2.zappy5.app/sitemap.xml
-- Robots: https://mizhat-a54a77c2.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://mizhat-a54a77c2.zappy5.app/llms-full.txt
-- Products (JSON): https://mizhat-a54a77c2.zappy5.app/products.json
-- Products (Google Merchant RSS): https://mizhat-a54a77c2.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
